@@ -111,7 +111,7 @@ If you prefer not to use Git, you can download the project as a ZIP file:
 
 This is a standard frontend project, so you can run it directly in your web browser without any complex setup or server configuration:
 
-1. Open the app folder on your computer: `kanban-todolist/.finished/` (the repository root has no `index.html`). The folder name starts with a dot, so macOS Finder and most Linux file managers hide it by default (press `Cmd+Shift+.` in Finder or `Ctrl+H` in most Linux file managers to show hidden folders).
+1. Open the app's `.finished/` folder inside the cloned or extracted project (`kanban-todolist/.finished/` for a clone; a GitHub ZIP extracts to `kanban-todolist-main/`, so use `kanban-todolist-main/.finished/`). The project root has no `index.html`. The folder name starts with a dot, so macOS Finder and most Linux file managers hide it by default (press `Cmd+Shift+.` in Finder or `Ctrl+H` in most Linux file managers to show hidden folders).
 2. Locate the `index.html` file.
 3. **Double-click** the `index.html` file to launch it in your default web browser.
 
