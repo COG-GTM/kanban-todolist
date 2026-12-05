@@ -89,13 +89,13 @@ If you have Git installed, you can clone the repository by following these steps
 2. Run the following command:
    
     ```bash
-    git clone <repository-url>
+    git clone https://github.com/COG-GTM/kanban-todolist.git
     ```
 
-4. Navigate into the project directory:
+3. Navigate into the app folder (the finished app lives in the hidden `.finished/` folder of the repository):
 
     ```bash
-    cd daily-task-tracker
+    cd kanban-todolist/.finished
     ```
 
 ### 2. Download as ZIP
@@ -111,7 +111,7 @@ If you prefer not to use Git, you can download the project as a ZIP file:
 
 This is a standard frontend project, so you can run it directly in your web browser without any complex setup or server configuration:
 
-1. Open the project folder on your computer.
+1. Open the app folder on your computer: `kanban-todolist/.finished/` (the repository root has no `index.html`). The folder name starts with a dot, so macOS Finder and most Linux file managers hide it by default (press `Cmd+Shift+.` in Finder or `Ctrl+H` in most Linux file managers to show hidden folders).
 2. Locate the `index.html` file.
 3. **Double-click** the `index.html` file to launch it in your default web browser.
 
@@ -131,15 +131,19 @@ Sessions are **only** created when the server is explicitly told which org and u
 
 ### Start the server
 
+From the repository root:
+
 ```bash
-cd finished
+cd .finished
 DEVIN_API_KEY=your_key_here \
 DEVIN_ORG_ID=org-your_org_id \
 DEVIN_USER_EMAIL=you@yourcompany.com \
 npm start
 ```
 
-Then open http://localhost:3000. The server serves the static app and exposes:
+Alternatively, copy `.env.example` to `.env` in the same folder, fill in the three values, and run `npm start`; the server loads `.env` on startup (variables already exported in your shell take precedence). Set `PORT` to use a port other than `3000`.
+
+Then open http://localhost:3000 (or the `PORT` you set). The server serves the static app and exposes:
 
 - `GET  /api/devin/config` — whether Devin is configured (`{ enabled }`); the frontend uses this to show/hide the Devin UI
 - `POST /api/devin/sessions` — create a session (`{ prompt, title }`), attributed to `DEVIN_USER_EMAIL` via `create_as_user_id`
