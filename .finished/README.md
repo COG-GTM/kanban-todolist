@@ -141,7 +141,7 @@ DEVIN_USER_EMAIL=you@yourcompany.com \
 npm start
 ```
 
-Alternatively, copy `.env.example` to `.env` in the same folder, fill in the three values, and run `npm start`; the server loads `.env` on startup (variables already exported in your shell take precedence). Set `PORT` to use a port other than `3000`.
+Set `PORT` to use a port other than `3000`.
 
 Then open http://localhost:3000 (or the `PORT` you set). The server serves the static app and exposes:
 
